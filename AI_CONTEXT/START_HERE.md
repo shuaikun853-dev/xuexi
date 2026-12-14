@@ -23,10 +23,10 @@
 3. PROGRESS/CURRENT_TASK.md
 4. PROGRESS/MASTERY_MATRIX.md
 5. ROADMAP.md
-6. CURRICULUM/README.md 和当前阶段课程
-7. PROJECTS/FASTSEARCH/README.md、ARCHITECTURE.md
+6. [课程目录](../CURRICULUM/README.md)和当前阶段课程，按课程名称和里程碑核对阶段编号
+7. [里程碑](../PROJECTS/FASTSEARCH/README.md)和[项目架构](../PROJECTS/FASTSEARCH/ARCHITECTURE.md)
 8. 最近一份 SESSIONS 记录
-9. 与当前任务相关的技术决策文档
+9. 与当前任务相关的技术决策文档，旧编号参见[路线调整](../DECISIONS/0002-LEARNING-PATH.md)
 
 如果无法访问 GitHub 仓库，明确说明访问限制，并要求学习者提供必要文件；不要假装已经读取。
 
@@ -40,11 +40,13 @@
 - 当前阻塞
 - 下一步任务及验收标准
 
-然后直接从 CURRENT_TASK 继续。不要重复已通过验收的课程，也不要因为旧聊天里出现过某个术语就认为学习者已经掌握。
+学习时从 CURRENT_TASK 继续。阶段 0 的首次运行实验和阶段 1 第 1 节共用证据。上一课如使用了完整答案，先按当前任务做一次变式复测。不要重复已通过验收的课程，也不要因为旧聊天里出现过某个术语就认为学习者已经掌握。
 
 如果状态文件没有证据，标记为“未评估”，通过一个小问题或小练习验证，不要要求学习者重述全部历史。
 
 ## 4. 每次学习结束必须写回仓库
+
+仅在实际学习后执行本节。课程规划、文档调整和工作交付不产生课次。若里程碑通过了对应验证，同步项目表。公开内容只使用脱敏后的相对路径、虚构样本与可公开的结果。
 
 一次有效学习结束时，更新：
 - PROGRESS/CURRENT_TASK.md
