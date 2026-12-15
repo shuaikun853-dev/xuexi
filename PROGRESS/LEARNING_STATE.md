@@ -7,6 +7,7 @@
 - 当前阶段：阶段 0 / 阶段 1 交界
 - 当前课程：阶段 0 后续练习：定位编译错误与开始调试
 - 当前状态：阶段 0 第一课“代码改了，为什么输出没变？”已通过；下一项调试练习待开始
+- 最新交接档案：[0001-2026-12-15-handoff.md](../SESSIONS/0001-2026-12-15-handoff.md)
 - 最近一次学习记录：[2026-12-15-csharp-program-execution.md](../SESSIONS/2026-12-15-csharp-program-execution.md)
 - 最近知识笔记：[PHASE-00-LESSON-01-PROGRAM-EXECUTION.md](../NOTES/PHASE-00-LESSON-01-PROGRAM-EXECUTION.md)
 - 当前代码仓库：shuaikun853-dev/xuexi
